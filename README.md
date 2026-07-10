@@ -82,7 +82,7 @@ AI-CRM/
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/ai-first-crm.git
+git clone https://github.com/Madesh-cse/AI-CRM-HCP.git
 
 cd ai-crm-frontend
 ```
